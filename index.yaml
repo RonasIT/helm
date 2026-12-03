@@ -170,6 +170,30 @@ entries:
   laravel:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-03T08:34:42.197265688Z"
+    dependencies:
+    - alias: postgresql
+      condition: postgresql.enabled
+      name: postgres
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.19.5
+    - condition: mariadb.enabled
+      name: mariadb
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.16.5
+    - condition: redis.enabled
+      name: redis
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.30.4
+    description: A Helm chart for Kubernetes to deploy Laravel applications
+    digest: ea355e141f8b00e48813379c33115bb7e768c3c376b0b9272249266cbf9423a7
+    name: laravel
+    type: application
+    urls:
+    - https://github.com/RonasIT/helm/releases/download/laravel-3.0.2/laravel-3.0.2.tgz
+    version: 3.0.2
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-11-16T07:34:15.256477758Z"
     dependencies:
     - alias: postgresql
@@ -1183,4 +1207,4 @@ entries:
     urls:
     - https://github.com/RonasIT/helm/releases/download/web-no-nodeselector-0.2.1/web-no-nodeselector-0.2.1.tgz
     version: 0.2.1
-generated: "2026-11-16T07:34:15.256660302Z"
+generated: "2026-12-03T08:34:42.197618836Z"
