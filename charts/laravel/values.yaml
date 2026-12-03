@@ -114,12 +114,14 @@ postgresql:
     size: 1Gi
   nodeSelector:
     default-node-pool: 'true'
+  # shared_buffers (128MB, the PostgreSQL default) is shared memory and counts against the limit.
+  # The limit leaves 64Mi on top of it for backends, work_mem and autovacuum, as the 2.x chart did.
   resources:
     requests:
       cpu: 50m
       memory: 128Mi
     limits:
-      memory: 128Mi
+      memory: 192Mi
 
 mariadb:
   enabled: false

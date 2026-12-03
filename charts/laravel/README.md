@@ -1,6 +1,6 @@
 # laravel
 
-![Version: 3.0.1](https://img.shields.io/badge/Version-3.0.1-informational?style=flat-square)
+![Version: 3.0.2](https://img.shields.io/badge/Version-3.0.2-informational?style=flat-square)
 
 ## Installing the Chart
 
@@ -103,7 +103,7 @@ $ helm install laravel ronas/laravel
 | postgresql.image.imagePullPolicy | string | `"IfNotPresent"` |  |
 | postgresql.nodeSelector.default-node-pool | string | `"true"` |  |
 | postgresql.persistence.size | string | `"1Gi"` |  |
-| postgresql.resources.limits.memory | string | `"128Mi"` |  |
+| postgresql.resources.limits.memory | string | `"192Mi"` |  |
 | postgresql.resources.requests.cpu | string | `"50m"` |  |
 | postgresql.resources.requests.memory | string | `"128Mi"` |  |
 | readinessProbe.enabled | bool | `true` |  |
